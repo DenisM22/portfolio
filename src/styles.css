@@ -160,10 +160,11 @@ button, a { font: inherit; }
 }
 
 .hero-photo {
-  width: min(168px, 34vw);
-  height: min(210px, 42vw);
+  width: min(220px, 44vw);
+  height: min(220px, 44vw);
+  aspect-ratio: 1 / 1;
   object-fit: cover;
-  object-position: center 20%;
+  object-position: center;
   background: #111;
 }
 
